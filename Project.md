@@ -9,39 +9,42 @@ As part of our project for CS5200 we are trying to build an online movie ticket 
 
 Following are the Users which can access our website:
 
-1.	Anonymous User – 
-•	He can browse our website and see the movies that are currently running in the theaters, and movie trailers. 
-•	He can click on the movie poster and read the movie reviews.
-•	He can view the list of theatres and the show timings. 
+1.	Anonymous User –
+* He can browse our website and see the movies that are currently running in the theaters, and movie trailers. 
+* He can click on the movie poster and read the movie reviews.
+* He can view the list of theatres and the show timings. 
+
 2.	Admin User –
-•	Admin can do CRUD operations on Users of the website
-•	He can do CRUD operations on the theaters.
-•	Admin can delete any movie reviews
-•	Can do CRUD operations on Movies.
+* Admin can do CRUD operations on Users of the website
+* He can do CRUD operations on the theaters.
+* Admin can delete any movie reviews
+* Can do CRUD operations on Movies.
+
 3.	Registred User-
-•	Can view the movies currently running in the theaters.
-•	Can book a seat for a movie show.
-•	Review a movie and theatre.
-•	Follow another users to get notifications when they write any reviews.
+* Can view the movies currently running in the theaters.
+* Can book a seat for a movie show.
+* Review a movie and theatre.
+* Follow another users to get notifications when they write any reviews.
+
 4.	Multiplex Representatives-
-•	Can add, update, delete  show timings
-•	View Theatre reviews
-•	Can add, update, delete a movie.
-•	Can add, update, delete theatre information.
+* Can add, update, delete  show timings
+* View Theatre reviews
+* Can add, update, delete a movie.
+* Can add, update, delete theatre information.
 
 Relation between Users:
-1.	A user can book a show added by theatre representative
-2.	A user can write a review for a theatre added by theatre representative
+1. A user can book a show added by theatre representative
+2. A user can write a review for a theatre added by theatre representative
 
 Following are the domain objects:
-1.	Reviews
-2.	Movies
-3.	Theatres
+1. Reviews
+2. Movies
+3. Theatres
 
 Relation between domain Objects:
-1.	Theatre and Movies have reviews
-2.	A Movie is played in a theatre.
-3.	A theatre has many movies running.
+1. Theatre and Movies have reviews
+2. A Movie is played in a theatre.
+3. A theatre has many movies running.
 
 Relation between users and domian objects-
 1.	A user can write movie and theatre reviews.

@@ -2,9 +2,9 @@
 
 Problem Statement-  To Build a website where the user can book online movie tickets, review movies, read movie and theatre reviews and watch movie trailers. 
 
-Internet has made our lives simpler and we do not need to stand in long queues outside a multiplex to buy movie tickets anymore.  We can book a ticket online. Pick our favourite seats and follow other users to get updates on their activities.
+The Internet has made our lives simpler and we do not need to stand in long queues outside a multiplex to buy movie tickets anymore.  We can book a ticket online. Pick our favorite seats and follow other users to get updates on their activities.
 
-As part of our project for CS5200 we are trying to build an online movie ticket booking system where different users will have different privileges.
+As part of our project for CS5200, we are trying to build an online movie ticket booking system where different users will have different privileges.
 
 
 Following are the Users which can access our website:
@@ -24,7 +24,7 @@ Following are the Users which can access our website:
 * Can view the movies currently running in the theaters.
 * Can book a seat for a movie show.
 * Review a movie and theatre.
-* Follow another users to get notifications when they write any reviews.
+* Follow another user to get notifications when they write any reviews.
 
 4.	Multiplex Representatives-
 * Can add, update, delete  show timings
@@ -32,7 +32,7 @@ Following are the Users which can access our website:
 * Can add, update, delete a movie.
 * Can add, update, delete theatre information.
 
-Relation between Users:
+The relation between Users:
 1. A user can book a show added by theatre representative
 2. A user can write a review for a theatre added by theatre representative
 
@@ -41,12 +41,12 @@ Following are the domain objects:
 2. Movies
 3. Theatres
 
-Relation between domain Objects:
+The relation between domain Objects:
 1. Theatre and Movies have reviews
 2. A Movie is played in a theatre.
 3. A theatre has many movies running.
 
-Relation between users and domian objects-
+Relation between users and domain objects-
 1.	A user can write movie and theatre reviews.
 2.	A user can book movie tickets
 
@@ -57,9 +57,9 @@ Relation between users and domian objects-
 
 APIs:
 
-1.	We are going to use “The open movie database API” for our project. The api would be used to get movie posters, plot and cast of the movie.
+1.	We are going to use “The open movie database API” for our project. The API would be used to get movie posters, plot, and cast of the movie.
 
-2.	Another API that we are using in our project is the “Google Maps” api to display the direction from the users home to the theatre where the user has an upcoming  movie show. 
+2.	Another API that we are using in our project is the “Google Maps” API to display the direction from the users home to the theatre where the user has an upcoming movie show. 
 
-3.	We are also going to use the “Trailer Addict api” to display the trailer of the movies currently running in the theatres. 
+3.	We are also going to use the “Trailer Addict API” to display the trailer of the movies currently running in the theatres. 
 

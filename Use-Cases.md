@@ -111,3 +111,5 @@ Steps:
 1)Login as admin  
 2)The profile shows a list of users  
 3)Click on delete button for any user  
+
+### Other Use Cases

@@ -20,7 +20,7 @@ Case1:
 2)Search movies playing near you in the search bar
 
 ### Use Case 3
-_Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc _ 
+_Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc_ 
 
 Steps   
 Case1:  
@@ -81,7 +81,7 @@ Steps:
 7)Add/view reviews  
 
 ### Use Case 8
-_Provide URL to GitHub Wiki with DETAILED Instructions to test an admin creates a user  _
+_Provide URL to GitHub Wiki with DETAILED Instructions to test an admin creates a user_
 
 Steps:    
 1)Login as admin    

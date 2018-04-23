@@ -6,17 +6,18 @@ A User can follow another User to see their reviews about movies and theatres.
 Steps:  
 1)Login  
 2)Click on the movie title  
-3)if their are any reviews present about the movie just click on select to follow and user  
+3)If there are any reviews present about the movie just click on follow button to follow that user
 4)The link to user's profile you followed will show up in your profile.  
-5)Click on the users name in your profile to see all their reviews.  
+5)Click on the user's name in your profile to see all their reviews.  
+6)You can also see your followers list on your profile.
 
 ### Use Case 2
-_Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc_
+_Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for a list of domain objects that match criteria, e.g., search for movies with a title, search for events around Boston, search for restaurants near me, etc_
 
 Steps  
 Case1:  
-1)Go to Home page a anonymous  
-2)Search a movies playing near you in the search bar
+1)Go to Homepage as an anonymous  
+2)Search movies playing near you in the search bar
 
 ### Use Case 3
 _Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc _ 
@@ -25,23 +26,23 @@ Steps
 Case1:  
 1)Login as customer   
 2)Search a movie in the search bar  
-3)Click on movie title to see movie details and movie reviews  
+3)Click on a movie title to see movie details and movie reviews  
 
 Case2:  
-1)Login as theatre owner  
+1)Log in as a theatre owner  
 2)Search a movie in the search bar  
-3)Insert movie to database to add a movie show for it  
+3)Insert movie to a database to add a movie show for it  
 
 ### Use Case 4
 _Provide URL to GitHub Wiki with DETAILED Instructions to test a user views all domain objects related to the user, e.g., a critic sees all their movie reviews listed in their profile page, a buyer sees all orders and/or items listed in their profile page, etc_
 
 A user can see the following things on his profile:  
-1)His reviews for movies or theatres  
+1)His reviews for movies or theatres 
 
 Steps:  
 1)Login  
 2)Go to profile via Navbar option  
-3)You can see the reviews written by the user.   
+3)You can see the reviews written by the user 
 
 ### Use Case 5
 _Provide URL to GitHub Wiki with DETAILED Instructions to test a user views all other users related to the_
@@ -55,7 +56,7 @@ A user can see the following things on his profile:
 Steps:  
 1)Login  
 2)Go to profile via Navbar option  
-3)You can see the a list of people following the user and a list of people the user is following.  
+3)You can see the list of people following the user and a list of people the user is following.  
 
 ### Use Case 6
 _Provide URL to GitHub Wiki with DETAILED Instructions to test a user related to a domain object, e.g., a user_
@@ -72,9 +73,9 @@ _Provide URL to GitHub Wiki with DETAILED Instructions to test a domain object r
 Reviews related to Movies and theaters  
 Steps:  
 1)Login  
-2)Click on a Movie title on home page  
+2)Click on a Movie title on the homepage  
 3)Add/view a movie review  
-4)Go to Home page  
+4)Go to Homepage  
 5)Click on Book Now for a movie  
 6)Click on a theater name  
 7)Add/view reviews  
@@ -92,15 +93,15 @@ _Provide URL to GitHub Wiki with DETAILED Instructions to test an admin lists al
 
 Steps:  
 1)Login as admin  
-2)The profile shows list of users, Theatre Owners, Movies Now playing and All Reviews.  
+2)The profile shows a list of users, Theatre Owners, Movies Now playing and All Reviews.  
 
 ### Use Case 10
 _Provide URL to GitHub Wiki with DETAILED Instructions to test an admin edits/updates a particular user_  
 
 Steps:  
 1)Login as admin  
-2)The profile shows list of users    
-3)Click on edit button for any user    
+2)The profile shows a list of users    
+3)Click on the edit button for any user    
 4)Update information for that user    
 
 ### Use Case 11
@@ -108,5 +109,5 @@ _Provide URL to GitHub Wiki with DETAILED Instructions to test an admin removes 
 
 Steps:  
 1)Login as admin  
-2)The profile shows list of users  
+2)The profile shows a list of users  
 3)Click on delete button for any user  

@@ -1,7 +1,7 @@
 **Sequence Diagrams**
 
 1) Class diagram
-![](https://github.com/shindemanoj/BookMyShow/blob/master/Uml/class_diagram.jpeg)
+![](https://github.com/shindemanoj/BookMyShow/blob/master/Uml/DBMS%20.png)
 
 2) System Sequence diagram
 ![](https://github.com/shindemanoj/BookMyShow/blob/master/Uml/System.jpeg)

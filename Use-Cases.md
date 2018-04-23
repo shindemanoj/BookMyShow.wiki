@@ -1,4 +1,4 @@
-# Use Case 1
+### Use Case 1
 _Provide URL to GitHub Wiki with DETAILED Instructions to test a user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc_
 
 A User can follow another User to see their reviews about movies and theatres.

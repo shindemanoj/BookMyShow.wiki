@@ -16,15 +16,18 @@ Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches fo
 Steps  
 Case1:  
 1)Go to Home page a anonymous  
-2)Search a movie in the search bar  
-3)Click on movie title to see movie details  
+2)Search a movies playing near you in the search bar
 
-Case2:  
+### Use Case 3
+Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc  
+
+Steps   
+Case1:  
 1)Login as customer   
 2)Search a movie in the search bar  
 3)Click on movie title to see movie details and movie reviews  
 
-Case3:  
+Case2:  
 1)Login as theatre owner  
 2)Search a movie in the search bar  
 3)Insert movie to database to add a movie show for it  

@@ -113,3 +113,13 @@ Steps:
 3)Click on delete button for any user  
 
 ### Other Use Cases
+_Movie ticket Booking_  
+
+Steps:  
+1)Login as customer  
+2)Search for a movie on Home Page  
+3)Click on Book now  
+4) Select date, time and theatre for the movie show  
+5)after clicking on theatre name choose you seats  
+6)Click on confirm booking  
+7)You can now go to your profile and see your ticket details  

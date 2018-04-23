@@ -11,7 +11,7 @@ Steps:
 5)Click on the users name in your profile to see all their reviews.  
 
 ### Use Case 2
-Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc
+_Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, etc_
 
 Steps  
 Case1:  
@@ -19,7 +19,7 @@ Case1:
 2)Search a movies playing near you in the search bar
 
 ### Use Case 3
-Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc  
+_Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc _ 
 
 Steps   
 Case1:  
@@ -78,6 +78,14 @@ Steps:
 5)Click on Book Now for a movie  
 6)Click on a theater name  
 7)Add/view reviews  
+
+### Use Case 8
+_Provide URL to GitHub Wiki with DETAILED Instructions to test an admin creates a user  _
+
+Steps:    
+1)Login as admin    
+2)The profile shows a button to Add User    
+3)A pop up opens where admin can add user details and save to create the user  
 
 ### Use Case 9
 _Provide URL to GitHub Wiki with DETAILED Instructions to test an admin lists all users_  

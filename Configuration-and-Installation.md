@@ -5,5 +5,5 @@ Running the app:
 3) If the project fails to build when you run it, go into the application.properties file and make sure the server.port=#### setting is running on a port that is free on your machine. 
 4) If there are any other problems getting the project running, please contact us.
 
-Our webapp is also deployed on AWS.
+Our webapp is also deployed on AWS.  
 Link to app: [http://ec2-54-158-61-151.compute-1.amazonaws.com:8080](http://ec2-54-158-61-151.compute-1.amazonaws.com:8080)

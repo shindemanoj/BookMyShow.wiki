@@ -123,3 +123,6 @@ Steps:
 5)after clicking on theatre name choose you seats  
 6)Click on confirm booking  
 7)You can now go to your profile and see your ticket details  
+
+
+The Application is also responsive to screen size.
